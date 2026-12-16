@@ -1,0 +1,13 @@
+sector_id,sector_name,keywords
+SEC01,Carbon Tech,carbon capture; carbon removal; carbon storage; carbon utilisation; carbon utilization; direct air capture; carbon sequestration
+SEC02,Climate Tech,climate resilience; climate adaptation; climate risk; decarbonisation; decarbonization; emissions reduction; reduce emissions; reducing emissions; climate analytics
+SEC03,Emerging Tech,quantum computing; synthetic biology; robotics; artificial intelligence; machine learning
+SEC04,Energy Solutions,renewable energy; clean energy; solar energy; solar power; wind power; energy storage; battery storage; batteries; smart grid; hydrogen energy; grid resilience
+SEC05,Food & Land Use,sustainable agriculture; precision agriculture; alternative protein; food security; vertical farming; regenerative agriculture
+SEC06,Green Buildings & Construction,smart building; green building; sustainable construction; low-carbon concrete; energy-efficient building; energy efficient building
+SEC07,Longevity & Health Tech,digital health; healthtech; health tech; medical technolog; medical device; diagnostic; longevity; healthcare; therapeutic; biopharma; patient care; hospital; clinical diagnosis
+SEC08,Sustainable Materials & Circularity,circular economy; recycling; recycled material; waste reduction; waste valorisation; waste valorization; biomaterial; closed-loop; product lifecycle
+SEC09,Transport & Logistics,sustainable logistics; green logistics; supply chain; supply-chain; freight; maritime transport; logistics optimis; logistics optimiz
+SEC10,Urban Mobility,urban mobility; public transport; micromobility; traffic optimisation; traffic optimization; autonomous vehicle; electric vehicle; urban transport
+SEC11,Urban Security,public safety; critical infrastructure; cybersecurity; cyber security; emergency response; emergency preparedness; infrastructure resilience
+SEC12,Water Solutions,water purification; water treatment; water management; water monitoring; water reuse; wastewater; desalination; water quality; water security; water leak

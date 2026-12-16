@@ -1,0 +1,72 @@
+# Keep tables in the browser for this many page updates, so returning to a tab does not send an unchanged table again.
+[global]
+maxCachedMessageAge = 50
+
+[server]
+headless = true
+address = "127.0.0.1"
+port = 8516
+maxUploadSize = 50
+runOnSave = false
+fileWatcherType = "none"
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+font = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap, sans-serif"
+baseFontSize = 14
+headingFontSizes = ["32px", "24px", "20px", "17px", "15px", "13px"]
+headingFontWeights = [700, 700, 600, 600, 600, 500]
+metricValueFontSize = "28px"
+metricValueFontWeight = 700
+baseRadius = "10px"
+buttonRadius = "9px"
+showWidgetBorder = true
+showSidebarBorder = true
+linkUnderline = false
+paddingTop = "1rem"
+paddingBottom = "2rem"
+
+[theme.light]
+primaryColor = "#2459BB"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F5F7FA"
+textColor = "#172B45"
+borderColor = "#E1E7EF"
+linkColor = "#2459BB"
+dataframeBorderColor = "#E1E7EF"
+dataframeHeaderBackgroundColor = "#EEF2F7"
+greenColor = "#197352"
+blueColor = "#2459BB"
+orangeColor = "#946018"
+chartCategoricalColors = ["#2459BB", "#16756E", "#946018"]
+
+[theme.light.sidebar]
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#EAF1FE"
+
+[theme.dark]
+primaryColor = "#3875D5"
+backgroundColor = "#101720"
+secondaryBackgroundColor = "#19232F"
+textColor = "#EDF2F8"
+borderColor = "#334155"
+linkColor = "#8EB6FF"
+dataframeBorderColor = "#334155"
+dataframeHeaderBackgroundColor = "#253142"
+greenColor = "#83D9B5"
+blueColor = "#8EB6FF"
+orangeColor = "#E8BD7F"
+chartCategoricalColors = ["#8EB6FF", "#88D6CE", "#E8BD7F"]
+
+[theme.dark.sidebar]
+backgroundColor = "#19232F"
+secondaryBackgroundColor = "#243959"
+
+[theme.sidebar]
+paddingTop = "0.5rem"
+paddingBottom = "1rem"
+
+[client]
+toolbarMode = "viewer"

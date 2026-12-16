@@ -1,0 +1,347 @@
+{
+  "version": "competition-2027-2026-11-08",
+  "source_url": "https://iie.smu.edu.sg/lkygbpc/competition",
+  "checked_at": "2026-11-08",
+  "eligibility": {
+    "graduation_cutoff": "2022-03-31",
+    "student_reference_date": "2027-03-31",
+    "study_mode": "full_time",
+    "dropout_policy": "review: official page gives conflicting end dates"
+  },
+  "areas": [
+    {
+      "name": "Carbon Tech",
+      "aliases": [],
+      "description": "Carbon capture, conversion, storage and removal.",
+      "keywords": [
+        "carbon capture",
+        "carbon removal",
+        "carbon storage",
+        "carbon utilisation",
+        "carbon utilization",
+        "direct air capture",
+        "carbon sequestration"
+      ],
+      "topics": [
+        "carbon capture",
+        "carbon accounting",
+        "carbon markets",
+        "carbon utilisation",
+        "carbon storage",
+        "ESG reporting"
+      ]
+    },
+    {
+      "name": "Climate Tech",
+      "aliases": [],
+      "description": "Emissions reduction and climate adaptation or resilience.",
+      "keywords": [
+        "climate resilience",
+        "climate adaptation",
+        "climate risk",
+        "decarbonisation",
+        "decarbonization",
+        "emissions reduction",
+        "reduce emissions",
+        "reducing emissions",
+        "climate analytics"
+      ],
+      "topics": [
+        "climate analytics",
+        "adaptation",
+        "emissions measurement",
+        "climate resilience"
+      ]
+    },
+    {
+      "name": "Emerging Tech",
+      "aliases": [],
+      "description": "Breakthrough technologies with documented societal or urban applications.",
+      "keywords": [
+        "quantum computing",
+        "synthetic biology",
+        "robotics",
+        "artificial intelligence",
+        "machine learning"
+      ],
+      "topics": [
+        "artificial intelligence",
+        "robotics",
+        "synthetic biology",
+        "quantum computing",
+        "fintech",
+        "advanced manufacturing"
+      ]
+    },
+    {
+      "name": "Energy Solutions",
+      "aliases": [
+        "Energy Transitions"
+      ],
+      "description": "Clean energy generation, storage, grids and access.",
+      "keywords": [
+        "renewable energy",
+        "clean energy",
+        "solar energy",
+        "solar power",
+        "wind power",
+        "energy storage",
+        "battery storage",
+        "batteries",
+        "smart grid",
+        "hydrogen energy",
+        "grid resilience"
+      ],
+      "topics": [
+        "batteries",
+        "hydrogen",
+        "smart grids",
+        "renewable energy",
+        "grid resilience"
+      ]
+    },
+    {
+      "name": "Food & Land Use",
+      "aliases": [
+        "Food and Land use",
+        "Food and Land Use"
+      ],
+      "description": "Sustainable farming, alternative proteins and lower-impact food security.",
+      "keywords": [
+        "sustainable agriculture",
+        "precision agriculture",
+        "alternative protein",
+        "food security",
+        "vertical farming",
+        "regenerative agriculture"
+      ],
+      "topics": [
+        "precision agriculture",
+        "alternative proteins",
+        "food processing",
+        "food security"
+      ]
+    },
+    {
+      "name": "Green Buildings & Construction",
+      "aliases": [
+        "Green Building & Construction",
+        "Green Buildings & Constructions",
+        "Green Buildings and Constructions"
+      ],
+      "description": "Resource-efficient buildings, materials and sustainable construction.",
+      "keywords": [
+        "smart building",
+        "green building",
+        "sustainable construction",
+        "low-carbon concrete",
+        "energy-efficient building",
+        "energy efficient building"
+      ],
+      "topics": [
+        "smart buildings",
+        "low-carbon concrete",
+        "construction robotics",
+        "energy-efficient buildings"
+      ]
+    },
+    {
+      "name": "Longevity & Health Tech",
+      "aliases": [
+        "Public Health",
+        "Longevity and HealthTech"
+      ],
+      "description": "Health technology for prevention, access and wellbeing.",
+      "keywords": [
+        "digital health",
+        "healthtech",
+        "health tech",
+        "medical technolog",
+        "medical device",
+        "diagnostic",
+        "longevity",
+        "healthcare",
+        "therapeutic",
+        "biopharma",
+        "patient care",
+        "hospital",
+        "clinical diagnosis"
+      ],
+      "topics": [
+        "diagnostics",
+        "digital health",
+        "medical devices",
+        "preventive care"
+      ]
+    },
+    {
+      "name": "Sustainable Materials & Circularity",
+      "aliases": ["Sustainable Materials and Circularity"],
+      "description": "Recycling, waste reduction and longer, more efficient material lifecycles.",
+      "keywords": [
+        "circular economy",
+        "recycling",
+        "recycled material",
+        "waste reduction",
+        "waste valorisation",
+        "waste valorization",
+        "biomaterial",
+        "closed-loop",
+        "product lifecycle"
+      ],
+      "topics": [
+        "recycling",
+        "biomaterials",
+        "waste valorisation",
+        "closed-loop systems"
+      ]
+    },
+    {
+      "name": "Transport & Logistics",
+      "aliases": [],
+      "description": "Lower-impact freight, transport networks and supply chains.",
+      "keywords": [
+        "sustainable logistics",
+        "green logistics",
+        "supply chain",
+        "supply-chain",
+        "freight",
+        "maritime transport",
+        "logistics optimis",
+        "logistics optimiz"
+      ],
+      "topics": [
+        "maritime systems",
+        "warehousing",
+        "supply-chain analytics",
+        "EV infrastructure"
+      ]
+    },
+    {
+      "name": "Urban Mobility",
+      "aliases": [
+        "Urban Mobility Solutions"
+      ],
+      "description": "Safer, cleaner and more efficient movement within cities.",
+      "keywords": [
+        "urban mobility",
+        "public transport",
+        "micromobility",
+        "traffic optimisation",
+        "traffic optimization",
+        "autonomous vehicle",
+        "electric vehicle",
+        "urban transport"
+      ],
+      "topics": [
+        "electric vehicles",
+        "micromobility",
+        "traffic optimisation",
+        "autonomous vehicles"
+      ]
+    },
+    {
+      "name": "Urban Security",
+      "aliases": [
+        "Homeland Security"
+      ],
+      "description": "Public safety, resilient infrastructure and emergency or cyber protection.",
+      "keywords": [
+        "public safety",
+        "critical infrastructure",
+        "cybersecurity",
+        "cyber security",
+        "emergency response",
+        "emergency preparedness",
+        "infrastructure resilience"
+      ],
+      "topics": [
+        "cybersecurity",
+        "critical infrastructure",
+        "emergency response",
+        "surveillance"
+      ]
+    },
+    {
+      "name": "Water Solutions",
+      "aliases": [],
+      "description": "Water treatment, monitoring, efficiency and reuse.",
+      "keywords": [
+        "water purification",
+        "water treatment",
+        "water management",
+        "water monitoring",
+        "water reuse",
+        "wastewater",
+        "desalination",
+        "water quality",
+        "water security",
+        "water leak"
+      ],
+      "topics": [
+        "wastewater",
+        "desalination",
+        "water quality monitoring",
+        "water purification",
+        "leak detection"
+      ]
+    }
+  ],
+  "industry_label_aliases": {
+    "healthtech": [
+      "Longevity & Health Tech"
+    ],
+    "health tech": [
+      "Longevity & Health Tech"
+    ],
+    "healthcare": [
+      "Longevity & Health Tech"
+    ],
+    "healthcare technology": [
+      "Longevity & Health Tech"
+    ],
+    "medical devices": [
+      "Longevity & Health Tech"
+    ],
+    "medical device": [
+      "Longevity & Health Tech"
+    ],
+    "medtech": [
+      "Longevity & Health Tech"
+    ],
+    "digital health": [
+      "Longevity & Health Tech"
+    ],
+    "renewable energy": [
+      "Energy Solutions"
+    ],
+    "battery technology": [
+      "Energy Solutions"
+    ],
+    "energy storage": [
+      "Energy Solutions"
+    ],
+    "clean energy": [
+      "Energy Solutions"
+    ],
+    "energy & climate": [
+      "Energy Solutions",
+      "Climate Tech"
+    ],
+    "construction & property": [
+      "Green Buildings & Construction"
+    ],
+    "cybersecurity": [
+      "Urban Security"
+    ],
+    "cyber security": [
+      "Urban Security"
+    ],
+    "food & agriculture": [
+      "Food & Land Use"
+    ],
+    "mobility & logistics": [
+      "Transport & Logistics"
+    ]
+  }
+}

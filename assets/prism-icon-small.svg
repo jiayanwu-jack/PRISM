@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="PRISM">
+  <defs><clipPath id="prism"><path d="M234.3 72.3Q256.0 34.0 277.7 72.3L462.3 397.7Q484.0 436.0 440.0 436.0L72.0 436.0Q28.0 436.0 49.7 397.7Z"/></clipPath></defs>
+  <rect width="512" height="512" rx="96" fill="#10203d"/>
+  <g clip-path="url(#prism)">
+    <path fill="#D3E7FF" d="M0 0h512v512H0z"/>
+    <path fill="#8EB6FF" d="M256 34L512 34L512 512L220 436Z"/>
+    <path fill="#3875D5" d="M238.7 227L512 134L512 512L220 436Z"/>
+    <path fill="#F2B64E" d="M227.9 347.6L512 313.5L512 512L220 436Z"/>
+  </g>
+</svg>

@@ -1,0 +1,26 @@
+# Allowlist: never send desktop databases, .env files or archives to the builder.
+**
+!Dockerfile
+!requirements.txt
+!build_assets.py
+!.streamlit/
+!.streamlit/config.toml
+!streamlit_app.py
+!prism/
+!prism/**
+!sourcing/
+!sourcing/**
+!outreach/
+!outreach/**
+!assets/
+!assets/**
+**/__pycache__/
+**/*.pyc
+**/.env*
+**/secrets.toml
+**/*.db
+**/*.zip
+**/*.log
+**/*-*.py
+**/*conflicted copy*
+assets/contact_geography.csv

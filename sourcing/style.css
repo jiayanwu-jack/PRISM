@@ -1,0 +1,548 @@
+/* App-owned classes and keyed containers keep widget styling local. */
+[data-testid="stMainBlockContainer"] { padding-inline: 28px; max-width: none; width: 100%; }
+[data-testid="stHeader"] { background: transparent; }
+[data-testid="stMainBlockContainer"]:has(.st-key-prism_identity) { padding-top: 1.5rem; }
+.st-key-prism_identity p { letter-spacing: .06em; font-size: 12px; font-weight: 600; }
+[data-testid="stMainBlockContainer"]:has(.st-key-prism_identity) h1 { font-size: 16px; }
+.st-key-prism_overview_summary [data-testid="stMetricValue"],
+.st-key-prism_overview_attention [data-testid="stMetricValue"] { font-size: clamp(1.3rem, 1.85vw, 2.1rem); }
+.st-key-prism_overview_summary [data-testid="stMetricLabel"] p {
+    white-space: nowrap;
+    font-size: clamp(11.5px, 0.9vw, 14px);
+}
+.st-key-prism_overview_research_review,
+.st-key-prism_overview_outreach_review { flex-wrap: nowrap !important; }
+.st-key-prism_overview_research_review > [data-testid="stElementContainer"],
+.st-key-prism_overview_outreach_review > [data-testid="stElementContainer"] {
+    flex: 0 1 auto !important;
+    min-width: 0 !important;
+    max-width: 100%;
+}
+.st-key-prism_overview_research_review > [data-testid="stElementContainer"]:has([data-testid="stButton"]),
+.st-key-prism_overview_outreach_review > [data-testid="stElementContainer"]:has([data-testid="stButton"]) {
+    flex: 0 0 auto !important;
+}
+.st-key-prism_overview_research_review [data-testid="stButton"] button,
+.st-key-prism_overview_outreach_review [data-testid="stButton"] button {
+    max-width: 112px;
+}
+.st-key-prism_overview_research_review [data-testid="stButton"] p,
+.st-key-prism_overview_outreach_review [data-testid="stButton"] p {
+    overflow-wrap: normal !important;
+    word-break: normal !important;
+}
+.st-key-prism_overview_attention [data-testid="stMetricLabel"] p {
+    white-space: normal !important;
+    font-size: clamp(11.5px, 0.9vw, 13.5px);
+}
+[data-testid="stDialog"] > div { max-width: 870px; background: var(--st-background-color); border-radius: 12px; }
+[data-testid="stDialog"] > div:has(.st-key-enrichment_results_layout) { width: min(1240px, calc(100vw - 48px)); max-width: min(1240px, calc(100vw - 48px)); }
+[role="dialog"] { background: var(--st-background-color); border-radius: 12px; }
+.st-key-pending_approval_tabs [role="tablist"] {
+    gap: 8px; padding: 6px; border: 1px solid var(--st-border-color);
+    border-radius: 10px; background: var(--st-secondary-background-color);
+}
+.st-key-pending_approval_tabs [role="tab"] {
+    flex: 1; justify-content: center; min-height: 46px; padding: 10px 14px; border-radius: 7px;
+}
+.st-key-pending_approval_tabs [role="tab"] p { font-size: 15px; font-weight: 600; }
+.st-key-pending_approval_tabs [role="tab"][aria-selected="true"] {
+    color: var(--st-primary-color); background: color-mix(in srgb, var(--st-primary-color) 12%, var(--st-background-color));
+}
+.st-key-theme_toggle { position:absolute; width:0; height:0; overflow:hidden; }
+/* Keep theme-token syncing active; theme selection stays in the native menu. */
+#sourcing-theme-control { display:none; }
+
+/* PRISM homepage */
+.stApp:has(.st-key-home) { background: var(--st-secondary-background-color); }
+.st-key-home {
+    --prism-home-muted: color-mix(in srgb, var(--st-text-color) 76%, var(--st-background-color));
+    max-width: 1184px;
+    margin-inline: auto;
+}
+[data-testid="stMainBlockContainer"]:has(.st-key-home) { padding-top: 22px; }
+.prism-home-brand { display: flex; align-items: center; gap: 12px; color: var(--st-text-color); }
+.prism-home-brand h1 {
+    margin: 0;
+    padding: 0;
+    color: inherit;
+    font-size: 22px;
+    line-height: 1.1;
+    font-weight: 750;
+    letter-spacing: .055em;
+}
+.prism-home-full-name { display: block; padding-top: 4px; font-size: 12px; line-height: 1.35; color: var(--prism-home-muted); }
+.prism-home-icon {
+    display: grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    flex-shrink: 0;
+    border-radius: 12px;
+}
+.prism-mark { display: block; width: 44px; height: 44px; flex-shrink: 0; }
+.prism-sidebar-brand { display: flex; align-items: center; gap: 9px; margin: 0; }
+.prism-sidebar-brand .prism-mark { width: 26px; height: 26px; }
+.st-key-home_actions :is(button, a) { color: var(--prism-home-muted); font-weight: 600; min-height: 38px; }
+.st-key-home_actions [data-testid="stLinkButton"] a { background: transparent; border-color: transparent; }
+.st-key-home_actions :is(button, a):hover { color: var(--st-text-color); }
+.st-key-home_settings button {
+    color: var(--st-text-color);
+    background: var(--st-background-color);
+    border-color: var(--st-border-color);
+}
+.st-key-home h2 { margin: 0; padding: 0; font-size: 22px; letter-spacing: -.025em; }
+.st-key-home [data-testid="stElementContainer"]:has(:is(h2, h3)) { padding-bottom: 6px; }
+:is(.st-key-home_card_founders, .st-key-home_card_judges, .st-key-home_card_matching, .st-key-home_card_deck) {
+    --prism-card-accent: var(--sourcing-sidebar-accent);
+    position: relative;
+    padding: 20px 23px 12px;
+    border-color: var(--st-border-color);
+    border-radius: 16px;
+    background: var(--st-background-color);
+    transition: border-color .15s ease, box-shadow .15s ease;
+}
+.st-key-home_card_judges { --prism-card-accent: var(--st-green-color); }
+.st-key-home_card_matching { --prism-card-accent: color-mix(in srgb, #8771d1 73%, var(--st-text-color)); }
+.st-key-home_card_deck { --prism-card-accent: color-mix(in srgb, #c97a12 73%, var(--st-text-color)); }
+.prism-home-icon {
+    color: var(--prism-card-accent);
+    background: color-mix(in srgb, var(--prism-card-accent) 11%, var(--st-background-color));
+}
+:is(.st-key-home_card_matching, .st-key-home_card_deck) .prism-home-icon { width: 36px; height: 36px; border-radius: 10px; }
+.sourcing-material-icon { font-family: 'Material Symbols Rounded'; font-size: 23px; font-weight: 400; line-height: 1; user-select: none; }
+.st-key-home h3 { padding: 0; margin: 3px 0 0; font-size: 23px; font-weight: 700; letter-spacing: -.025em; }
+.st-key-home :where([data-testid="stMarkdownContainer"]) > p { color: var(--prism-home-muted); font-size: 14px; }
+.st-key-home dl.prism-home-counts {
+    display: flex;
+    flex-wrap: wrap;
+    margin: 6px 0 0;
+    padding: 10px 0;
+    padding-inline-start: 0;
+    border-radius: 10px;
+    background: color-mix(in srgb, var(--prism-card-accent) 6%, var(--st-background-color));
+}
+.prism-home-counts > div { display: flex; flex-direction: column; flex: 1; gap: 3px; padding: 0 16px; }
+.prism-home-counts > div + div { border-inline-start: 1px solid var(--st-border-color); }
+.prism-home-counts dt { color: var(--prism-home-muted); font-size: 12px; line-height: 1.35; }
+.prism-home-counts dd {
+    order: -1;
+    margin: 0;
+    font-size: 24px;
+    font-weight: 680;
+    line-height: 1.1;
+    font-variant-numeric: tabular-nums;
+}
+:is(.st-key-home_card_founders, .st-key-home_card_judges, .st-key-home_card_matching):is(:hover, :focus-within) {
+    border-color: color-mix(in srgb, var(--prism-card-accent) 62%, var(--st-border-color));
+    box-shadow: 0 5px 18px #060e2014;
+}
+/* Let the native button handle pointer input across the card and keyboard input at the action. */
+:is(.st-key-home_founders, .st-key-home_judges, .st-key-home_matching, .st-key-home_deck) { position: static !important; }
+:is(.st-key-home_founders, .st-key-home_judges, .st-key-home_matching, .st-key-home_deck) button {
+    position: static;
+    min-height: 44px;
+    padding: 4px 0;
+    color: var(--prism-card-accent);
+    font-weight: 650;
+}
+:is(.st-key-home_founders, .st-key-home_judges, .st-key-home_matching, .st-key-home_deck) button [data-has-shortcut] {
+    flex-direction: row-reverse;
+    gap: 8px;
+}
+:is(.st-key-home_founders, .st-key-home_judges, .st-key-home_matching, .st-key-home_deck) button p { color: inherit; font-weight: inherit; }
+:is(.st-key-home_founders, .st-key-home_judges, .st-key-home_matching, .st-key-home_deck) button:hover {
+    color: var(--prism-card-accent);
+    background: transparent;
+    text-decoration: underline;
+}
+:is(.st-key-home_founders, .st-key-home_judges, .st-key-home_matching, .st-key-home_deck) button::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    border-radius: inherit;
+    cursor: pointer;
+}
+.st-key-home :is(button, a):focus-visible { outline: 2px solid var(--sourcing-sidebar-accent); outline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) {
+    .st-key-home :is(.st-key-home_card_founders, .st-key-home_card_judges, .st-key-home_card_matching, .st-key-home_card_deck) {
+        transition: none;
+    }
+}
+
+.st-key-test_mode_notice { margin-bottom: 12px; }
+/* Keep st.info's native theme colours so the test banner also updates when
+   the user switches themes without rerunning the Python script. */
+.st-key-sidebar_navigation { gap: 4px; }
+.st-key-sidebar_navigation button, .st-key-sidebar_footer button {
+    justify-content: flex-start; text-align: left; min-height: 44px;
+    padding: 10px 12px; font-family: inherit; font-size: 15px; font-weight: 400;
+    border: 1px solid transparent; border-radius: 7px; color: var(--sourcing-sidebar-muted);
+}
+.st-key-sidebar_navigation button p, .st-key-sidebar_footer button p, .st-key-sidebar_back button p {
+    font-family: inherit; font-size: 15px; font-weight: 400;
+}
+/* Native buttons stretch an inner flex wrapper across their width. Align
+   that wrapper too, so icons and labels share the same left edge. */
+.st-key-sidebar_navigation button > div,
+.st-key-sidebar_footer button > div { justify-content: flex-start; text-align: left; }
+.st-key-sidebar_navigation button[kind="primary"] {
+    background: var(--sourcing-sidebar-selected); color: var(--sourcing-sidebar-accent); font-weight: 400;
+    border-color: transparent; box-shadow: none;
+}
+.st-key-sidebar_navigation button:hover, .st-key-sidebar_footer button:hover {
+    background: var(--sourcing-sidebar-selected); color: var(--sourcing-sidebar-accent);
+}
+.st-key-sidebar_back button { justify-content: center; min-height: 44px; color: var(--st-text-color); font-size: 15px; font-weight: 400; }
+.st-key-sidebar_workspace_heading { margin: 1px 0; }
+.st-key-sidebar_workspace_heading p { font-size: 13px; font-weight: 400; color: var(--sourcing-sidebar-muted); }
+[data-testid="stSidebar"] [data-baseweb="select"] { font-size: 15px; }
+.st-key-sidebar_layout { min-height: calc(100dvh - 4.5rem); }
+.st-key-sidebar_layout, .st-key-sidebar_layout > * { flex-shrink: 0; }
+.st-key-sidebar_layout > div:has(> .st-key-sidebar_footer) { margin-top: auto; }
+.st-key-sidebar_footer { padding-top: 13px; border-top: 1px solid var(--st-border-color); margin-top: auto; }
+.st-key-sidebar_footer button { background: transparent; }
+.st-key-settings_heading { padding: 9px 10px 4px; }
+.st-key-settings_header > [data-testid="stLayoutWrapper"]:has(> .st-key-settings_session) {
+    margin-inline-start: auto;
+}
+.st-key-page_header h1 { padding: 0; line-height: 1.35; }
+.st-key-page_header { margin-bottom: 2px; }
+.st-key-metric_sources, .st-key-metric_pool, .st-key-metric_outreach,
+.st-key-workflow, .st-key-provider_card, .st-key-limits_panel {
+    background: var(--st-background-color);
+}
+.st-key-workflow { margin-top: 8px; }
+.st-key-workflow h3 { font-size: 15px; font-weight: 500; padding: 0; }
+.st-key-workflow_row_0, .st-key-workflow_row_1 { padding-bottom: 14px; border-bottom: 1px solid var(--st-border-color); }
+.st-key-workflow_row_1, .st-key-workflow_row_2 { padding-top: 3px; }
+[class*="-credential_value-"] input { -webkit-text-security: disc; }
+[class*="-credential_value-"] input::placeholder { -webkit-text-security: none; }
+.st-key-provider_card h3 { padding: 0 0 1rem; font-size: 15px; font-weight: 500; }
+/* Dialogs have a separate scroll area and cannot use the main workspace footer. */
+[class*="st-key-prism_search_field_"] {
+    position: relative;
+    --prism-search-submit-size: 2rem;
+}
+[class*="st-key-prism_search_field_"] [data-testid="stTextInputRootElement"] {
+    padding-inline-end: calc(var(--prism-search-submit-size) + 3px);
+}
+[class*="st-key-prism_search_field_"] [data-testid="stElementContainer"]:has([data-testid="stButton"]) {
+    position: absolute;
+    inset-inline-end: 2px;
+    inset-block-end: 3px;
+    width: var(--prism-search-submit-size);
+    height: var(--prism-search-submit-size);
+}
+[class*="st-key-prism_search_field_"] [data-testid="stButton"] button {
+    position: relative;
+    width: var(--prism-search-submit-size);
+    height: var(--prism-search-submit-size);
+    min-height: 0;
+    padding: 0;
+}
+[class*="st-key-prism_search_field_"] [data-testid="stButton"] [data-testid="stIconMaterial"] {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+[class*="st-key-prism_search_field_"] [data-testid="stButton"] [data-testid="stMarkdownContainer"] {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+}
+[class*="st-key-prism_search_field_"] [data-testid="InputInstructions"],
+.st-key-activity_filter_bar [data-testid="InputInstructions"],
+.st-key-candidate_manual_form [data-testid="InputInstructions"] { display: none; }
+
+/* No pop-up window is taller than the screen; longer content scrolls inside it. */
+[data-testid="stDialog"] > div {
+    max-height: calc(100dvh - 84px);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+}
+/* Full-screen table (prism/full_screen.py): the window fills the screen, hides everything above the table's summary
+   and gives the table the height left over by the actions below it. */
+[data-testid="stDialog"] > div:has(.st-key-prism_full_screen_table) {
+    width: calc(100vw - 24px); max-width: none; height: calc(100dvh - 24px); max-height: none; margin: -16px 12px;
+    display: flex; flex-direction: column;
+    & [data-testid="stVerticalBlock"] > :has(~ * .st-key-prism_full_screen_bar) { display: none; }
+    & :has(.st-key-prism_full_screen_table) { display: flex; flex-direction: column; flex: 1 1 auto; }
+    & .st-key-prism_full_screen_table {
+        flex: 1 1 220px; min-height: 220px; container-type: size; --prism-table-max-height: 100cqh;
+    }
+}
+[role="dialog"] [data-testid="stLayoutWrapper"]:has(> :is(.st-key-result_actions, .st-key-deleted_actions,
+    .st-key-edit_candidate_actions, .st-key-candidate_import_actions, .st-key-seed_source_import_actions,
+    .st-key-invitation_draft_actions, .st-key-match_correspondence_actions, .st-key-correspondence_details_actions, .st-key-prism_matching_popup_actions)) {
+    position: sticky; bottom: 0; z-index: 5;
+    background: var(--st-background-color);
+}
+:is(.st-key-result_actions, .st-key-deleted_actions, .st-key-edit_candidate_actions,
+    .st-key-candidate_import_actions, .st-key-seed_source_import_actions, .st-key-invitation_draft_actions,
+    .st-key-match_correspondence_actions, .st-key-correspondence_details_actions, .st-key-prism_matching_popup_actions) {
+    padding-block: 12px; border-top: 1px solid var(--st-border-color);
+    background: var(--st-background-color);
+}
+/* The way back from a deck's score details stays in view while the page scrolls. */
+[data-testid="stLayoutWrapper"]:has(> .st-key-prism_deck_back) {
+    position: sticky; top: 0; z-index: 20;
+    margin-inline: -28px; padding: 10px 28px;
+    width: calc(100% + 56px); max-width: none;
+    background: var(--st-secondary-background-color);
+    border-bottom: 1px solid var(--st-border-color);
+}
+/* Streamlit's clear header lies over that bar: let clicks through, except on its own buttons. */
+.stApp:has(.st-key-prism_deck_back) [data-testid="stHeader"],
+.stApp:has(.st-key-prism_deck_back) [data-testid="stHeader"] * { pointer-events: none; }
+.stApp:has(.st-key-prism_deck_back) [data-testid="stHeader"] :is(button, a, button *, a *) { pointer-events: auto; }
+/* Room for the button that reopens the sidebar. */
+.stApp:has([data-testid="stExpandSidebarButton"]) .st-key-prism_deck_back { padding-left: 36px; }
+.match-address-line { overflow-wrap: anywhere; }
+.match-address-warning {
+    background: color-mix(in srgb, #f2aa29 32%, var(--st-background-color));
+    color: var(--st-text-color);
+    font-weight: 650;
+    border-radius: 4px;
+    padding-inline: .2em;
+}
+[class*="st-key-remove_"] button { background:#bd252b; border-color:#bd252b; color:#fff; }
+[class*="st-key-reply_delete_"] button {
+    background: #bd252b; border-color: #bd252b; color: #fff;
+}
+[class*="st-key-reply_delete_"] button:hover:not(:disabled) { background: #a01f25; border-color: #a01f25; color: #fff; }
+[class*="st-key-reply_delete_"] button:disabled { opacity: .45; }
+[class*="st-key-remove_"] button p { color:#fff; }
+[class*="st-key-remove_"] button:hover:not(:disabled) { background:#a71e24; border-color:#a71e24; color:#fff; }
+[class*="st-key-remove_"] button:disabled { opacity:.45; background:#bd252b !important; border-color:#bd252b !important; color:#fff !important; }
+:is(.st-key-founder_delete_template_popover, .st-key-judge_delete_template_popover,
+    .st-key-founder_manage_template_delete, .st-key-judge_manage_template_delete) button {
+    background:#bd252b; border-color:#bd252b; color:#fff;
+}
+:is(.st-key-founder_delete_template_popover, .st-key-judge_delete_template_popover,
+    .st-key-founder_manage_template_delete, .st-key-judge_manage_template_delete) button p { color:#fff; }
+:is(.st-key-founder_delete_template_popover, .st-key-judge_delete_template_popover,
+    .st-key-founder_manage_template_delete, .st-key-judge_manage_template_delete) button:hover:not(:disabled) {
+    background:#a71e24; border-color:#a71e24; color:#fff;
+}
+.st-key-empty_state { background: var(--st-background-color); text-align: center; padding: 30px 20px; }
+/* Constrain only an expanded sidebar; let the native collapsed sidebar
+   release its width so the main panel fills the available space. */
+@media (min-width: 769px) {
+    [data-testid="stSidebar"] { top: 0; height: 100%; }
+    [data-testid="stSidebar"][data-collapsed="false"] { min-width: 244px; max-width: 244px; }
+    [data-testid="stSidebar"][data-collapsed="true"] { min-width: 0; max-width: 0; width: 0; }
+    [data-testid="stSidebarHeader"] { height: 32px; min-height: 32px; }
+}
+@media (max-width: 768px) {
+    [data-testid="stMainBlockContainer"] { padding-inline: 18px; padding-top: 1rem; }
+    [data-testid="stLayoutWrapper"]:has(> .st-key-prism_deck_back) { margin-inline: -18px; padding-inline: 18px; width: calc(100% + 36px); }
+}
+@media (max-width: 640px) {
+    .st-key-home { gap: 20px; }
+    .st-key-home_header { row-gap: 8px; }
+    .st-key-home_actions { justify-content: flex-start; }
+    :is(.st-key-home_card_founders, .st-key-home_card_judges, .st-key-home_card_matching, .st-key-home_card_deck) {
+        padding-inline: 19px;
+    }
+}
+
+/* ---- Visual refresh (Dec 2026): same layout, lighter cards on a tinted page ---- */
+.stApp:has([class*="st-key-prism_page_"]) :is([data-testid="stMain"], [data-testid="stBottom"] > div) {
+    background: var(--st-secondary-background-color);
+}
+.stApp:has(.st-key-prism_identity) [data-testid="stBottom"] > div { border-top: 1px solid var(--st-border-color); }
+.stApp:has(.st-key-prism_identity) [data-testid="stHeader"] { background: transparent; }
+/* Inputs sit on the tinted page, so give them the card colour. */
+.stApp:has(.st-key-prism_identity) [data-testid="stMain"] :is([data-baseweb="input"], [data-baseweb="base-input"],
+    [data-baseweb="select"] > div, [data-baseweb="textarea"], [data-testid="stDateInputField"]) {
+    background-color: var(--prism-filter-surface, var(--st-background-color));
+}
+.stApp:has(.st-key-prism_identity) [data-testid="stMain"] :is([data-baseweb="input"], [data-baseweb="base-input"]) input {
+    background-color: transparent;
+}
+/* Search fields and filter controls use the card colour of the current theme: white in light mode. */
+:is(
+    [data-testid="stTextInputRootElement"]:has(input[type="search"]),
+    :is(.st-key-reply_tracker_filters, [class*="st-key-filters-"], [class*="st-key-founder_contacts_"],
+        [class*="st-key-judge_contacts_"], [class*="-filter-"], [class*="st-key-search_log-"],
+        [class*="st-key-cb-facet-"], [class*="st-key-prism-coverage_country-"])
+        :is([data-testid="stDateInputField"],
+            :is([data-testid="stSelectbox"], [data-testid="stMultiSelect"]) [role="group"]:has([role="combobox"])),
+    [class*="-filter_menu"] [data-testid="stPopoverButton"]
+) {
+    --prism-filter-surface: var(--st-background-color);
+    background-color: var(--prism-filter-surface);
+    color: var(--st-text-color);
+
+    & :is(input, button, svg, [role="spinbutton"], [data-testid="stIconMaterial"]) { color: var(--st-text-color); }
+    & input::placeholder { color: color-mix(in srgb, var(--st-text-color) 70%, var(--st-background-color)); opacity: 1; }
+}
+/* The submit icon is positioned over the search field rather than inside it. */
+[class*="st-key-prism_search_field_"] [data-testid="stButton"] button {
+    color: var(--st-text-color);
+}
+/* Page and card headings */
+[data-testid="stMainBlockContainer"]:has(.st-key-prism_identity) h1 {
+    font-size: 24px; font-weight: 700; letter-spacing: -.02em;
+}
+[data-testid="stMainBlockContainer"] :is(.st-key-prism_overview_summary, .st-key-prism_overview_attention) h1 { font-size: 18px; }
+.st-key-prism_identity p { color: color-mix(in srgb, var(--st-text-color) 64%, var(--st-background-color)); }
+/* Cards: overview columns and expanders */
+[data-testid="stColumn"]:has(> [data-testid="stVerticalBlock"] :is(.st-key-prism_overview_summary, .st-key-prism_overview_attention)),
+.stApp:has(.st-key-prism_identity) [data-testid="stMain"] [data-testid="stExpander"] details {
+    background: var(--st-background-color);
+    border-radius: 14px;
+    box-shadow: 0 1px 2px rgba(15, 30, 58, .05);
+}
+.stApp:has(.st-key-prism_identity) [data-testid="stMain"] [data-testid="stExpander"] summary { font-weight: 600; }
+/* Overview figures as tinted tiles */
+.st-key-prism_overview_summary [data-testid="stElementContainer"]:has([data-testid="stMetric"]) { flex: 1 1 0; min-width: 0; }
+.st-key-prism_overview_summary [data-testid="stMetric"] {
+    width: 100%; box-sizing: border-box; padding: 10px 12px; border-radius: 10px;
+    background: color-mix(in srgb, var(--st-text-color) 4%, var(--st-background-color));
+}
+:is(.st-key-prism_overview_research_review, .st-key-prism_overview_outreach_review) {
+    padding: 10px 12px; border-radius: 10px; justify-content: space-between;
+}
+.st-key-prism_overview_research_review { background: color-mix(in srgb, var(--st-orange-color) 13%, var(--st-background-color)); }
+.st-key-prism_overview_outreach_review { background: color-mix(in srgb, var(--st-red-color) 10%, var(--st-background-color)); }
+.st-key-prism_overview_research_review [data-testid="stMetricLabel"] p { color: var(--st-orange-text-color, var(--st-orange-color)); font-weight: 600; }
+.st-key-prism_overview_outreach_review [data-testid="stMetricLabel"] p { color: var(--st-red-text-color, var(--st-red-color)); font-weight: 600; }
+[data-testid="stMetricValue"] { font-weight: 700; }
+/* Match the previous coverage panel with a static heading. */
+.st-key-coverage_section {
+    background: var(--st-background-color);
+    border-radius: 14px;
+    box-shadow: 0 1px 2px rgba(15, 30, 58, .05);
+}
+.st-key-coverage_section h3 { font-size: 16px; font-weight: 600; }
+.st-key-prism_coverage_scorecard { background: var(--st-background-color); }
+.st-key-prism_coverage_scorecard strong {
+    font-size: clamp(1.45rem, 2.3vw, 2rem);
+    line-height: 1;
+    font-variant-numeric: tabular-nums;
+}
+/* Track replies view cards */
+[class*="st-key-reply_tracker-"][class*="-card-"] button {
+    justify-content: flex-start; text-align: left; padding: 12px 16px; border-radius: 12px;
+    background: var(--st-background-color); border: 1px solid var(--st-border-color); color: var(--st-text-color);
+}
+[class*="st-key-reply_tracker-"][class*="-card-"] button > div { justify-content: flex-start; }
+[class*="st-key-reply_tracker-"][class*="-card-"] button p { margin: 0; text-align: left; font-size: 13px;
+    color: color-mix(in srgb, var(--st-text-color) 68%, var(--st-background-color)); }
+[class*="st-key-reply_tracker-"][class*="-card-"] button strong { font-size: 26px; font-weight: 700; color: var(--st-text-color); }
+[class*="st-key-reply_tracker-"][class*="-card-"] button[kind="primary"] {
+    background: color-mix(in srgb, var(--st-primary-color) 10%, var(--st-background-color));
+    border: 2px solid var(--st-primary-color);
+}
+[class*="st-key-reply_tracker-"][class*="-card-"] button[kind="primary"] p { color: var(--st-primary-color); font-weight: 600; }
+[class*="st-key-reply_tracker-"][class*="-card-"] button:hover { border-color: var(--st-primary-color); }
+/* Sidebar: workspace switch as a soft toggle, rounder navigation */
+[data-testid="stSidebar"] [data-testid="stButtonGroup"] [role="radiogroup"] {
+    gap: 4px; padding: 4px; border-radius: 10px;
+    background: color-mix(in srgb, var(--st-text-color) 6%, var(--st-background-color));
+}
+[data-testid="stSidebar"] [data-testid="stButtonGroup"] [role="radio"] {
+    border: 0 !important; border-radius: 7px !important; background: transparent; min-height: 34px;
+    color: var(--sourcing-sidebar-muted); font-weight: 600;
+}
+[data-testid="stSidebar"] [data-testid="stButtonGroup"] [role="radio"][aria-checked="true"] {
+    background: var(--st-background-color); color: var(--st-text-color); box-shadow: 0 1px 2px rgba(15, 30, 58, .16);
+}
+.st-key-sidebar_navigation button, .st-key-sidebar_footer button { border-radius: 9px; }
+.st-key-sidebar_navigation button p, .st-key-sidebar_footer button p { font-size: 14px; font-weight: 500; }
+.st-key-sidebar_navigation button[kind="primary"] p { font-weight: 600; }
+/* Home: cards lift slightly */
+:is(.st-key-home_card_founders, .st-key-home_card_judges, .st-key-home_card_matching, .st-key-home_card_deck) {
+    box-shadow: 0 1px 2px rgba(15, 30, 58, .05);
+}
+.st-key-home_header { padding-bottom: 18px; border-bottom: 1px solid var(--st-border-color); }
+
+.elig-timeline { display: grid; gap: 4px; margin: 4px 0 2px; }
+.elig-tl-row { display: grid; grid-template-columns: minmax(0, 38%) minmax(0, 1fr); gap: 10px; align-items: center; }
+.elig-tl-label { font-size: .8rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.elig-tl-track { position: relative; height: 12px; border-radius: 6px;
+    background: color-mix(in srgb, var(--st-text-color) 7%, transparent); }
+.elig-tl-bar { position: absolute; top: 0; bottom: 0; border-radius: 6px;
+    background: color-mix(in srgb, var(--st-text-color) 32%, transparent); }
+.elig-tl-bar.relevant { background: var(--st-green-color, #197352); }
+.elig-tl-axis { display: flex; justify-content: space-between; margin-left: calc(38% + 10px);
+    font-size: .75rem; opacity: .7; }
+
+/* Matching Overview: links that wrap read from the left, like a list. */
+[class*="st-key-prism_matching_card_"] button p,
+.st-key-prism_matching_attention button p {
+    text-align: left;
+}
+
+/* Matching and deck evaluation cards use the card colour of the Sourcing overview, in both themes. */
+:is([class*="st-key-prism_matching_card_"], .st-key-prism_matching_attention, .st-key-prism_matching_draft,
+    .st-key-prism_matching_status, .st-key-prism_matching_rules,
+    [class*="st-key-prism_matching_settings_card_"], [class*="st-key-prism_matching_statistics_"], .st-key-prism_matching_panel_sheet, [class*="st-key-prism_matching_workload_sheet_"],
+    [class*="st-key-prism_matching_file_"], [class*="st-key-prism_deck_card_"],
+    .st-key-prism_deck_top_lists, .st-key-prism_deck_disagreements,
+    [class*="st-key-prism-deck-dimension-"], [class*="st-key-prism-deck-row-"]) {
+    background: var(--st-background-color);
+}
+
+/* What the colours in the sector matrix mean. */
+.prism-fit-legend { display: flex; flex-wrap: wrap; gap: 4px 20px; font-size: .86rem; }
+.prism-fit-legend i { display: inline-block; width: 12px; height: 12px; margin-right: 6px; border: 1px solid var(--st-border-color); border-radius: 3px; vertical-align: -1px; }
+
+/* The sheet beside the judge table starts level with it, below the row for the table's icons. */
+[data-testid="stLayoutWrapper"]:has(> [class*="st-key-prism_matching_workload_sheet_"]) { margin-top: 28px; }
+[class*="st-key-prism_matching_remove_"] button:not(:disabled),
+[class*="st-key-prism_matching_remove_"] button:not(:disabled) p { color: var(--prism-remove); }
+[class*="st-key-prism_matching_remove_"] button:hover p { text-decoration: underline; }
+/* Unsaved changes stay in view while the sheet scrolls. */
+[data-testid="stLayoutWrapper"]:has(> .st-key-prism_matching_workload_draft) {
+    position: sticky; top: 0; z-index: 2; border-radius: 10px; background: var(--st-background-color);
+}
+
+/* Labels for judge types and startup categories; colours come from prism/labels.py. */
+.prism-label {
+    display: inline-block; padding: 1px 8px; border: 1px solid transparent; border-radius: 6px;
+    font-size: .86rem; font-weight: 500; line-height: 1.5; white-space: nowrap;
+}
+.prism-label-plain { border-color: var(--st-border-color); }
+:is(.prism-label-beta, .prism-label-infinity) { border-radius: 999px; }
+.prism-label-academic { background: var(--prism-academic-bg); color: var(--prism-academic-fg); }
+.prism-label-vc { background: var(--prism-vc-bg); color: var(--prism-vc-fg); }
+.prism-label-industry { background: var(--prism-industry-bg); color: var(--prism-industry-fg); }
+.prism-label-government { background: var(--prism-government-bg); color: var(--prism-government-fg); }
+.prism-label-additional { background: var(--prism-additional-bg); color: var(--prism-additional-fg); }
+.prism-label-beta { background: var(--prism-beta-bg); color: var(--prism-beta-fg); }
+.prism-label-infinity { background: var(--prism-infinity-bg); color: var(--prism-infinity-fg); }
+
+/* Streamlit floats a table's icons (columns, download, search, full screen) over whatever is above it.
+   They get their own row instead, and stay visible. The space is a margin, because tables with a fixed height would otherwise run into what follows. */
+[data-testid="stElementContainer"]:has(> [data-testid="stFullScreenFrame"] > [data-testid="stDataFrame"]) { margin-top: 28px; }
+[data-testid="stDataFrame"] > [data-testid="stElementToolbar"] {
+    top: -28px !important; padding: 0; opacity: 1; transition: none;
+    & [data-testid="stElementToolbarButtonContainer"] { height: 26px; padding: 0; background: transparent; box-shadow: none; }
+}
+
+/* The voice player shows nothing, so it must not add a gap to the page. */
+[data-testid="stLayoutWrapper"]:has(> [data-testid="stVerticalBlock"] > .st-key-prism-research_voice:only-child),
+.st-key-prism-reply_sync_voice { position: absolute; }
+
+/* Changing tabs (prism/page_switch.py): the chosen tab is selected at once, the old page fades and the new one fades in. */
+.st-key-prism-page_switch { position: absolute; }
+:is([class*="st-key-prism_page_"], [class*="st-key-prism_settings_page_"]) { animation: prism-page-in .18s ease-out; }
+@keyframes prism-page-in { from { opacity: 0; } }
+[data-prism-leaving] { opacity: .45; pointer-events: none; transition: opacity .2s ease .08s; }
+.st-key-sidebar_navigation button[data-prism-chosen] { background: var(--sourcing-sidebar-selected); color: var(--sourcing-sidebar-accent); }
+.st-key-sidebar_navigation button[kind="primary"][data-prism-left]:not(:hover) { background: transparent; color: var(--sourcing-sidebar-muted); }
+:root[data-prism-switching] [data-testid="stBottom"] > div > * { opacity: 0; pointer-events: none; }
+/* Nothing in here takes up space, except a notice about shared records. */
+[data-testid="stLayoutWrapper"]:has(> .st-key-prism_notices):not(:has([data-testid="stAlert"])) { position: absolute; }
+@media (prefers-reduced-motion: reduce) {
+    :is([class*="st-key-prism_page_"], [class*="st-key-prism_settings_page_"]) { animation: none; }
+    [data-prism-leaving] { transition: none; }
+}
